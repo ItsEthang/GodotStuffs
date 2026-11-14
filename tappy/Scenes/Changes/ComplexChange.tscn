@@ -55,6 +55,7 @@ _data = {
 }
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=914241979 node_paths=PackedStringArray("_animation")]
+process_mode = 3
 layer = 2
 script = ExtResource("1_fqsg8")
 _animation = NodePath("AnimationPlayer")
