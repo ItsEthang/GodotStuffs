@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://xnobkpyjo58a"]
+
+[ext_resource type="Texture2D" uid="uid://c7d53nanbsk1y" path="res://Assets/scene/colored_castle.png" id="1_dr6pc"]
+[ext_resource type="Texture2D" uid="uid://c43vmidihts63" path="res://Assets/player/parrot.png" id="2_wjuvt"]
+[ext_resource type="Texture2D" uid="uid://bhhfkpt2qlgat" path="res://Assets/env/elementWood015.png" id="3_1h1h0"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1h1h0"]
+friction = 0.2
+bounce = 0.2
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_nhgkl"]
+radius = 32.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nhgkl"]
+size = Vector2(108, 32)
+
+[node name="Node" type="Node" unique_id=1199530680]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1267043112]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+texture = ExtResource("1_dr6pc")
+
+[node name="Bird" type="RigidBody2D" parent="." unique_id=146996404]
+position = Vector2(413, 108)
+physics_material_override = SubResource("PhysicsMaterial_1h1h0")
+
+[node name="Sprite2D" type="Sprite2D" parent="Bird" unique_id=1260116417]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_wjuvt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bird" unique_id=718743404]
+shape = SubResource("CircleShape2D_nhgkl")
+
+[node name="Bird2" type="RigidBody2D" parent="." unique_id=1297264464]
+position = Vector2(514, 69)
+physics_material_override = SubResource("PhysicsMaterial_1h1h0")
+
+[node name="Sprite2D" type="Sprite2D" parent="Bird2" unique_id=1504514922]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_wjuvt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bird2" unique_id=1260124286]
+shape = SubResource("CircleShape2D_nhgkl")
+
+[node name="Bird3" type="RigidBody2D" parent="." unique_id=1159346728]
+position = Vector2(583, 204)
+physics_material_override = SubResource("PhysicsMaterial_1h1h0")
+
+[node name="Sprite2D" type="Sprite2D" parent="Bird3" unique_id=49713729]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_wjuvt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bird3" unique_id=1689736035]
+shape = SubResource("CircleShape2D_nhgkl")
+
+[node name="Plank" type="StaticBody2D" parent="." unique_id=736809776]
+position = Vector2(567, 523)
+
+[node name="Sprite2D" type="Sprite2D" parent="Plank" unique_id=1192438745]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_1h1h0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Plank" unique_id=926763795]
+shape = SubResource("RectangleShape2D_nhgkl")
+
+[node name="Plank2" type="StaticBody2D" parent="." unique_id=834869325]
+position = Vector2(399, 393)
+rotation = 0.71112823
+
+[node name="Sprite2D" type="Sprite2D" parent="Plank2" unique_id=1964121543]
+scale = Vector2(1, 0.5)
+texture = ExtResource("3_1h1h0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Plank2" unique_id=328544099]
+scale = Vector2(2, 1)
+shape = SubResource("RectangleShape2D_nhgkl")
+
+[node name="Plank3" type="StaticBody2D" parent="." unique_id=1792595266]
+position = Vector2(715, 503)
+
+[node name="Sprite2D" type="Sprite2D" parent="Plank3" unique_id=907464991]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_1h1h0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Plank3" unique_id=385277364]
+shape = SubResource("RectangleShape2D_nhgkl")
