@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://btc7ikugovadm"]
 
 [ext_resource type="Texture2D" uid="uid://c7d53nanbsk1y" path="res://Assets/scene/colored_castle.png" id="1_0ba56"]
+[ext_resource type="PackedScene" uid="uid://4nroecuchobm" path="res://Scenes/Animal/Animal.tscn" id="2_3hkb6"]
 
 [node name="Node" type="Node" unique_id=1199530680]
 
@@ -12,3 +13,6 @@ grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 4
 texture = ExtResource("1_0ba56")
+
+[node name="Animal" parent="." unique_id=1686542806 instance=ExtResource("2_3hkb6")]
+position = Vector2(226, 149)
