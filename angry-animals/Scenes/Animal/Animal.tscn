@@ -13,6 +13,7 @@ bounce = 0.3
 radius = 19.026299
 
 [node name="Animal" type="RigidBody2D" unique_id=1536978106 node_paths=PackedStringArray("_label", "_stretchSound", "_launchSound", "_kickSound")]
+input_pickable = true
 physics_material_override = SubResource("PhysicsMaterial_lib84")
 freeze = true
 contact_monitor = true
